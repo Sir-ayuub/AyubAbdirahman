@@ -1,57 +1,56 @@
+<!-- ===================== HEADER ===================== -->
+
 <div align="center">
 
-# 👋 Hi, I'm Ayub Abdi Ibrahim
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Learning+Software+Development+%F0%9F%9A%80;Building+My+Skills+Every+Day+%F0%9F%92%BB;Turning+Ideas+Into+Code+%E2%9C%A8;Never+Stop+Learning+%F0%9F%94%A5" alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&text=AYUB%20ABDI%20IBRAHIM&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=LEARN%20%7C%20BUILD%20%7C%20IMPROVE&descAlignY=60&descSize=18"/>
 
 <br/>
 
-### 🚀 Learner • Builder • Problem Solver
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=750&lines=Software+Developer+in+Progress+%F0%9F%9A%80;Learning+Something+New+Every+Day+%F0%9F%93%9A;Building+My+Future+One+Line+at+a+Time+%F0%9F%92%BB;Consistency+Over+Motivation+%F0%9F%94%A5;The+Journey+Has+Just+Begun+%E2%9C%A8" alt="Typing SVG"/>
+
+<br/>
+
+### 🚀 Learner &nbsp; • &nbsp; Builder &nbsp; • &nbsp; Problem Solver
 
 </div>
 
 ---
 
-## 🧠 About Me
+## 👋 Welcome
 
-I’m on a journey to become a better **Software Developer**, one line of code at a time.
+I'm **Ayub Abdi Ibrahim**, and this is more than just my GitHub profile.
 
-I’m still learning.
-I’m still making mistakes.
-I’m still figuring things out.
+It's a place where I document my **learning journey**, my challenges, my progress, and everything I build along the way.
 
-And that's exactly what makes this journey meaningful.
+I'm not here to prove that I know everything.
 
-> **I don't need to know everything today.
-> I just need to become better than I was yesterday.**
+I'm here to prove that **I'm willing to learn everything I need to reach my goals.**
+
+> **"I may be at the beginning of my journey, but I'm not planning to stay here."**
 
 ---
 
-## 📚 My Learning Journey
+## 🧠 My Philosophy
 
-I'm constantly learning, practicing, and challenging myself.
+<div align="center">
 
-```text
-Learn
-  ↓
-Practice
-  ↓
-Make Mistakes
-  ↓
-Fix Them
-  ↓
-Understand
-  ↓
-Improve
-  ↓
-Repeat 🔁
-```
+### Learn → Practice → Fail → Fix → Improve → Repeat 🔁
 
-Every problem I solve teaches me something.
+</div>
 
-Every bug I fix makes me stronger.
+I believe becoming a great developer doesn't happen overnight.
 
-Every project I build takes me one step closer to my goal.
+It happens through:
+
+- 📚 Learning when things are difficult
+- 💻 Practicing even when nobody is watching
+- 🐛 Fixing bugs instead of giving up
+- 🧩 Solving problems one step at a time
+- 🔥 Staying consistent when motivation disappears
+
+Every mistake is part of the process.
+
+Every difficult problem is another opportunity to grow.
 
 ---
 
@@ -59,54 +58,151 @@ Every project I build takes me one step closer to my goal.
 
 <div align="center">
 
-### "Consistency beats motivation."
+### **Consistency beats motivation.**
+
+<br/>
+
+**I don't need to be the best today.**
+
+**I just need to be better than yesterday.**
 
 </div>
 
-I know that becoming a great developer takes time.
+There will be days when the code doesn't work.
 
-There will be difficult days.
-There will be confusing problems.
-There will be moments when things don't work.
+There will be concepts that take time to understand.
 
-But I choose to keep going.
+There will be moments when progress feels slow.
+
+But I will keep showing up.
 
 **No shortcuts. No excuses. Just progress.**
 
 ---
 
-## 🎯 My Goal
-
-> **Become a skilled Full-Stack Developer and build useful things that I'm proud of.**
-
-I'm not trying to become great overnight.
-
-I'm building my skills **day by day, problem by problem, project by project.**
-
----
-
-## 💻 What You'll Find Here
-
-This GitHub is more than a collection of code.
-
-It's a **record of my growth.**
-
-As I learn new concepts and build new projects, this profile will grow with me.
-
-Today you may see a learner.
-
-Tomorrow, I hope you'll see how far that learner has come.
-
----
+## 📚 My Learning Journey
 
 <div align="center">
 
-## ⚡ Keep Going.
+| Stage | Focus |
+|------|------|
+| 🟢 | Learn the fundamentals |
+| 🟢 | Strengthen problem-solving |
+| 🟡 | Build real projects |
+| 🟡 | Understand backend development |
+| 🔵 | Become a Full-Stack Developer |
 
-### Learn. Build. Fail. Fix. Improve. Repeat.
+</div>
+
+I'm building my skills **one concept at a time**.
+
+I'm not rushing the process.
+
+I'm building a strong foundation.
+
+---
+
+## 💻 What I'm Working Toward
+
+<div align="center">
+
+### 🎯 Full-Stack Development
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
+**Frontend**
+
+HTML • CSS • JavaScript • React
+
+⬇️
+
+**Backend**
+
+Node.js • Express • APIs
+
+⬇️
+
+**Database**
+
+MongoDB
+
+⬇️
+
+### 🚀 Real-World Applications
+
+</div>
+
+---
+
+## 🌱 Currently Learning
+
+<div align="center">
+
+`Java` &nbsp; `JavaScript` &nbsp; `React` &nbsp; `Node.js` &nbsp; `Backend Development`
+
+</div>
+
+<br/>
+
+My current focus is not simply memorizing syntax.
+
+I'm focused on understanding **logic, problem-solving, and how everything works together.**
+
+---
+
+## 🏆 The Goal
+
+> **Become a skilled Full-Stack Developer and build things that I'm genuinely proud of.**
+
+I know the journey will take time.
+
+That's okay.
+
+I'm willing to put in the work.
+
+**Day by day.  
+Line by line.  
+Problem by problem.  
+Project by project.**
+
+---
+
+## 📈 This Profile Will Grow With Me
+
+Today, this profile represents a learner.
+
+Tomorrow, it will represent everything that learner has built.
+
+The projects will grow.
+
+The skills will grow.
+
+The knowledge will grow.
+
+And when I look back, I want this repository to remind me of one thing:
+
+<div align="center">
+
+### **I never gave up. 🔥**
+
+</div>
+
+---
+
+## ⚡ Final Reminder
+
+<div align="center">
+
+### Don't stop because it's hard.
+
+### Keep going because it's worth it.
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3500&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=Keep+Learning+%F0%9F%93%9A;Keep+Building+%F0%9F%92%BB;Keep+Growing+%F0%9F%8C%B1;Keep+Going+%F0%9F%94%A5" alt="Motivation"/>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer"/>
 
 </div>
