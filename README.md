@@ -1,15 +1,26 @@
+
 <div align="center">
 
-# 👋 Hi, I'm Ayub Abdirahman
+# Hi, I'm Ayub Abdirahman 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Software+Developer+in+Progress+%F0%9F%9A%80;Learning+%7C+Building+%7C+Growing+%F0%9F%94%A5" />
+### Full-Stack Developer | Lifelong Learner
 
-<br><br>
+<img src="images/profile.png" width="150" height="150" style="border-radius:50%;" alt="Ayub Abdirahman" />
 
-## 🔥 "The future belongs to those who keep going when the journey gets hard."
+Building modern applications with passion and consistency.
 
-<br>
+---
 
-### 🚀 Learn. Build. Improve. Never Give Up.
+### 💻 Technologies & Tools
+
+<img src="https://skillicons.dev/icons?i=js,react,nodejs,mysql,linux,git,github,vscode" />
+
+### 📊 GitHub Stats
+
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
+
+---
+
+**"Learn. Build. Improve. Repeat."** 🚀
 
 </div>
