@@ -15,9 +15,6 @@ Building modern applications with passion and consistency.
 
 <img src="https://skillicons.dev/icons?i=js,react,nodejs,mysql,linux,git,github,vscode" />
 
-### 📊 GitHub Stats
-
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
 
 ---
 
