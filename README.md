@@ -5,7 +5,7 @@
 
 ### Full-Stack Developer | Lifelong Learner
 
-<img src="./images/me.jpeg" width="150" height="150" style="border-radius:50%;" alt="Ayub Abdirahman" />
+<img src="./me.jpeg" width="150" height="150" style="border-radius:50%;" alt="Ayub Abdirahman" />
 
 Building modern applications with passion and consistency.
 
