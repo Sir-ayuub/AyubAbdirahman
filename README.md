@@ -5,7 +5,7 @@
 
 ### Full-Stack Developer | Lifelong Learner
 
-<img src="<img width="1080" height="1093" alt="WhatsApp Image 2026-12-08 at 12 59 52" src="https://github.com/user-attachments/assets/09750762-a6c2-4d94-9583-f9a87a3a41b8" />
+<img src="WhatsApp Image 2026-12-08 at 12.59.52.jpeg
 " width="150" height="150" style="border-radius:50%;" alt="Ayub Abdirahman" />
 
 Building modern applications with passion and consistency.
